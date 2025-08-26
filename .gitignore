@@ -10,6 +10,9 @@
 !.yarn/releases
 !.yarn/versions
 
+# pnpm
+# pnpm-lock.yaml should be committed to version control
+
 # testing
 /coverage
 
